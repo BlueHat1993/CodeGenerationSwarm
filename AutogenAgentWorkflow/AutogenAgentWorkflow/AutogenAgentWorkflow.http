@@ -1,0 +1,6 @@
+@AutogenAgentWorkflow_HostAddress = http://localhost:5107
+
+GET {{AutogenAgentWorkflow_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
